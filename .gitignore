@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+vwen/
+env/
+.env
+
+# Database
+# school.db  <-- Un-comment this if you want to upload the seeded demo data to GitHub
+# If you leave it commented, the 48 demo students will be uploaded to GitHub.
+
+# Vercel
+.vercel
